@@ -1,0 +1,22 @@
+{
+  "name": "nuaav-playwright-saucedemo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright + TypeScript E2E suite for SauceDemo (Nuaav offline coding exercise)",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:headed": "playwright test --project=chromium --headed",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@types/node": "^22.20.7",
+    "typescript": "^5.9.3"
+  }
+}
